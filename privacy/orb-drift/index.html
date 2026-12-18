@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://jackson008008.github.io/privacy/privacy/orb-drift/">
 <link rel="stylesheet" href="../styles.css">
 </head>
-<body data-app="orb-drift" data-effective="2026-12-19" data-build="50061e55ea79">
+<body data-app="orb-drift" data-effective="2026-12-19" data-build="a69badb2c084">
 <div class="wrap topbar"><a href="../index.html">← 全部隐私政策 / All policies</a> · <span>SOUL STUDIO · Privacy</span></div>
 <header class="wrap hero"><p class="kicker">Privacy · 隐私</p><h1>星流漂球隐私政策</h1><p class="lede">Orb Drift Privacy Policy</p><nav class="lang-links" aria-label="Language"><a href="#zh">简体中文</a><a href="#en">English</a></nav></header>
 <main class="wrap policy">
@@ -45,8 +45,15 @@
 <li><strong>Android</strong> · <code>android.permission.INTERNET</code>：用于向华为广告服务请求和展示广告，以及向华为应用内支付服务查询商品和购买信息；不用于访问我们自己的服务器或上传个人信息。</li>
 <li><strong>Android</strong> · <code>android.permission.ACCESS_NETWORK_STATE</code>：用于判断当前是否有网络，以决定是否能请求广告或恢复购买。</li>
 <li><strong>HarmonyOS</strong> · <code>ohos.permission.INTERNET</code>：仅用于在应用内加载随安装包提供的本地网页资源，不用于访问我们的服务器或上传个人信息。</li>
+<li><strong>Android</strong> · <code>android.permission.ACCESS_WIFI_STATE</code>：华为广告 SDK 用于判断当前 Wi-Fi 连接状态，以请求和优化广告。</li>
+<li><strong>Android</strong> · <code>android.permission.VIBRATE</code>：部分互动广告在用户操作时提供震动反馈。</li>
+<li><strong>Android</strong> · <code>android.permission.BROADCAST_STICKY</code>：华为广告 SDK 接收其内部广告状态广播。</li>
+<li><strong>Android</strong> · <code>android.permission.QUERY_ALL_PACKAGES</code>：华为广告 SDK 用于判断已安装应用，以支持广告落地页和安装状态检测。</li>
+<li><strong>Android</strong> · <code>android.permission.REQUEST_INSTALL_PACKAGES</code>：用于广告落地页中下载安装被推广的应用；安装始终需要用户确认。</li>
+<li><strong>Android</strong> · <code>com.hihonor.permission.MANAGE_FOLD_SCREEN</code>：用于荣耀折叠屏机型的广告展示适配。</li>
+<li><strong>Android</strong> · <code>com.hihonor.permission.MANAGE_FOLD_SCREEN_PRIVILEGED</code>：用于荣耀折叠屏机型的广告展示适配。</li>
 </ul>
-<p class="note">Android 版声明网络权限，用于华为广告和应用内支付；HarmonyOS 版目前仅声明 INTERNET，用于加载本地网页资源。</p>
+<p class="note">Android 版声明网络、Wi-Fi 状态及华为广告 SDK 所需的互动/广告落地页权限，用于华为广告和应用内支付；HarmonyOS 版目前仅声明 INTERNET，用于加载本地网页资源。</p>
 
 <h3>6. 第三方 SDK 与服务</h3>
 <p>为实现以下功能，本应用可能使用第三方 SDK 或服务：</p><ul>
@@ -109,8 +116,15 @@ Email: <a href="mailto:adsl008008@qq.com">adsl008008@qq.com</a></p>
 <li><strong>Android</strong> · <code>android.permission.INTERNET</code>: Used to request and display ads through Huawei Ads and to query products and purchases through Huawei In-App Purchases; not used to access our own servers or upload personal data.</li>
 <li><strong>Android</strong> · <code>android.permission.ACCESS_NETWORK_STATE</code>: Checks whether a network is available before requesting an ad or restoring purchases.</li>
 <li><strong>HarmonyOS</strong> · <code>ohos.permission.INTERNET</code>: Used only to load web assets packaged with the app; not used to access our servers or upload personal data.</li>
+<li><strong>Android</strong> · <code>android.permission.ACCESS_WIFI_STATE</code>: The Huawei Ads SDK checks Wi-Fi connection state to request and optimize ads.</li>
+<li><strong>Android</strong> · <code>android.permission.VIBRATE</code>: Some interactive ads provide vibration feedback on user action.</li>
+<li><strong>Android</strong> · <code>android.permission.BROADCAST_STICKY</code>: The Huawei Ads SDK receives its internal sticky ad-status broadcasts.</li>
+<li><strong>Android</strong> · <code>android.permission.QUERY_ALL_PACKAGES</code>: The Huawei Ads SDK checks installed apps to support ad landing pages and installation-status detection.</li>
+<li><strong>Android</strong> · <code>android.permission.REQUEST_INSTALL_PACKAGES</code>: Supports downloading/installing a promoted app from an ad landing page; installation always requires user confirmation.</li>
+<li><strong>Android</strong> · <code>com.hihonor.permission.MANAGE_FOLD_SCREEN</code>: Used for ad display adaptation on HONOR foldable devices.</li>
+<li><strong>Android</strong> · <code>com.hihonor.permission.MANAGE_FOLD_SCREEN_PRIVILEGED</code>: Used for ad display adaptation on HONOR foldable devices.</li>
 </ul>
-<p class="note">The Android version declares network permissions for Huawei Ads and In-App Purchases. The HarmonyOS version currently only declares INTERNET for bundled local web assets.</p>
+<p class="note">The Android version declares network/Wi-Fi state and the interaction/ad-landing permissions required by the Huawei Ads SDK for Huawei ads and in-app purchases. The HarmonyOS version currently only declares INTERNET for bundled local web assets.</p>
 
 <h3>6. Third-party SDKs and services</h3>
 <p>The App may use the following third-party SDKs or services:</p><ul>
