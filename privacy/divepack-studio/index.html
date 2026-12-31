@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://jackson008008.github.io/privacy/privacy/divepack-studio/">
 <link rel="stylesheet" href="../styles.css">
 </head>
-<body data-app="divepack-studio" data-effective="2026-12-31" data-build="1629c110353d">
+<body data-app="divepack-studio" data-effective="2026-12-31" data-build="cloud-phase2">
 <div class="wrap topbar"><a href="../index.html">← 全部隐私政策 / All policies</a> · <span>SOUL STUDIO · Privacy</span></div>
 <header class="wrap hero"><p class="kicker">Privacy · 隐私</p><h1>DivePack Studio隐私政策</h1><p class="lede">DivePack Studio Privacy Policy</p><nav class="lang-links" aria-label="Language"><a href="#zh">简体中文</a><a href="#en">English</a></nav></header>
 <main class="wrap policy">
@@ -28,40 +28,56 @@
 电子邮箱：<a href="mailto:adsl008008@qq.com">adsl008008@qq.com</a></p>
 
 <h3>3. 我们收集和使用哪些信息</h3>
-<p>本应用可以离线使用。本应用无需注册或登录。</p>
-<p>我们不会收集、上传或向第三方提供你的姓名、电子邮箱、电话号码、住址、位置、通讯录、照片、设备标识符等个人信息。</p>
-<p>如本应用未来新增需要收集个人信息的功能，我们会在启用前更新本政策并依法取得你的同意。</p>
+<p>本应用可以离线使用。云账号、真实小队和潜店清单是<strong>可选</strong>功能；不注册也能使用本机规划、装备、证件保险箱、方案记录和开放潜点搜索。使用云功能需要注册邮箱 + 密码账号并登录；当前版本不验证邮箱所有权，也未提供邮件验证码或找回密码。</p>
+<p>使用云功能时，我们会收集并处理以下信息：</p>
+<ul>
+<li><strong>账号信息</strong>：电子邮箱、加盐哈希后的密码、登录会话令牌（服务器只存哈希）、显示昵称、角色（潜水员/潜店）以及你自填的认证、累计潜水次数和最大深度。</li>
+<li><strong>小队与成员</strong>：小队名称、行程日期、人数上限、审批设置，成员的显示昵称/角色/自填资料、成员状态和加入时间；审批、拒绝、移除、退出和转让等操作记录。</li>
+<li><strong>共享方案</strong>：潜点、日期、深度、潜水风格、耐寒偏移、装备拥有模式、托运额度、海况数值、分箱设置，以及每件装备的共享/分箱/租赁标记。</li>
+<li><strong>公用装备认领与邀请</strong>：装备标识、认领账号和更新时间；邀请令牌哈希、过期时间、使用次数、撤销状态。</li>
+<li><strong>潜店档案与清单</strong>：店名、地点、联系方式、认证状态（当前没有人工认证流程，始终显示未认证）、清单标题、行程日期和项目（名称、由顾客自带或潜店提供、数量、尺码、备注、可选的装备库关联）。清单分享后对持有链接的人公开可读。</li>
+<li><strong>导入统计</strong>：记录某账号是否导入过某清单，以便潜店只看到去重后的数量；不向潜店显示你的邮箱、昵称或清单内容。删除账号后，此计数以不再关联账号的匿名方式保留。</li>
+<li><strong>安全与审计</strong>：为限流、防止滥用和排查问题，服务器可能记录 IP 地址、请求时间，以及加入、审批、移除、方案版本、认领、转让等操作记录。</li>
+</ul>
+<p>我们不会收集你的通讯录、精确位置、设备标识符或广告标识符，也不集成广告、统计分析、崩溃上报或支付 SDK。联盟链接由你的系统浏览器打开第三方网站，适用其自身隐私政策。</p>
 
 <h3>4. 仅保存在你设备上的信息</h3>
-<p>为了保存游戏进度和偏好，本应用会在你的设备本地保存以下信息：</p>
-<ul><li>潜水方案、装备与分箱、核对清单进度、语言/单位设置与分享次数</li><li>你主动保存的方案记录（潜点、日期、深度、湿衣推荐、总重、装备/分箱、清单与保存时间，仅保存在本机）</li><li>「我的」中的个人资料：昵称、角色、自填最高认证、累计潜水次数与最大深度（仅保存在本机）</li><li>我的装备库存（名称、购买/到期日期、使用次数、最大次数、保养周期、提醒天数和备注）与自定义潜点（名称、坐标、类型和备注），仅保存在本机</li><li>小队名称、潜伴昵称、邀请码与接力链</li><li>你主动存入离线保险箱的证件照片、标签、编号与到期日（仅保存在本机）</li></ul>
-<p>这些信息仅保存在你的设备中，我们不会将其上传到服务器或与第三方共享。你可以通过操作系统设置清除本应用数据，或卸载应用来删除这些数据。</p>
+<p>为了保存进度和偏好，本应用会在你的设备本地保存以下信息：</p>
+<ul><li>潜水方案、装备与分箱、核对清单进度、语言/单位设置与分享次数</li><li>你主动保存的方案记录（潜点、日期、深度、湿衣推荐、总重、装备/分箱、清单与保存时间，仅保存在本机）</li><li>「我的」中的个人资料：昵称、角色、自填最高认证、累计潜水次数与最大深度（仅保存在本机）</li><li>我的装备库存（名称、购买/到期日期、使用次数、最大次数、保养周期、提醒天数和备注）与自定义潜点（名称、坐标、类型和备注），仅保存在本机</li><li>小队名称、潜伴昵称、邀请码与接力链</li><li>你主动存入离线保险箱的证件照片、标签、编号与到期日（仅保存在本机）</li><li>你主动导入的潜店清单快照、已保存的商店清单链接和云账号登录会话</li></ul>
+<p>这些本地信息默认保存在你的设备中，不会自动上传。只有你主动使用云功能时，第 3 节列出的账号资料、共享方案字段、小队和潜店清单/导入操作才会发送到服务器。<strong>证件保险箱的照片、标签和编号，我的装备库存，已保存的方案记录和自定义潜点整表不会上传。</strong>你可以通过操作系统设置清除本应用数据，或卸载应用来删除本地数据。</p>
 
 <h3>5. 设备权限</h3>
 <p>为实现下列功能，本应用仅会请求必要的设备权限：</p>
 <ul>
-<li><strong>Android</strong> · <code>android.permission.INTERNET</code>：仅在你点击「查实时海况」时，向 Open-Meteo Marine API 发送所选潜点的经纬度并获取水温、浪高与海流；不用于账号、上传或分析。</li>
+<li><strong>Android</strong> · <code>android.permission.INTERNET</code>：用于可选的云账号、真实小队和潜店清单 HTTPS 请求，以及在你点击「查实时海况」时向 Open-Meteo Marine API 发送所选潜点的经纬度。不用于广告或分析，不读取通讯录、精确位置或设备标识符。</li>
 </ul>
-<p class="note">本应用仅发布 Android 版本（AppGallery）。没有广告 SDK、统计 SDK、支付 SDK 或华为账号登录；离线功能不需要网络。联盟链接会在系统浏览器中打开第三方网站。</p>
+<p class="note">本应用目前仅发布 Android 版本（AppGallery）。没有广告 SDK、统计 SDK、支付 SDK 或华为账号登录；离线功能不需要网络。可选的云账号由本应用自建服务器提供。联盟链接会在系统浏览器中打开第三方网站。</p>
 
 <h3>6. 第三方 SDK 与服务</h3>
 <p>为实现以下功能，本应用可能使用第三方 SDK 或服务：</p><ul>
 <li><strong>Open-Meteo Marine API</strong> — Open-Meteo：可选实时海况查询：把你选择的潜点经纬度发送给 Open-Meteo 获取海况数据。不发送账号、设备标识或联系人信息。 (<a href="https://open-meteo.com/en/terms">隐私政策</a>)</li>
 </ul>
+<p><strong>自建云服务</strong> — SOUL STUDIO：可选的云账号、真实小队与潜店清单存储在本应用运营者的服务器（服务器所在地：马来西亚），用于提供第 3 节所述功能。该服务不是第三方广告或分析服务。</p>
 
 <h3>7. 共享、转让和公开披露</h3>
-<p>我们不会出售、出租或向第三方共享你的个人信息，也不会将你的个人信息传输到境外。除取得你的单独同意或法律法规另有规定外，我们不会公开披露你的个人信息。</p>
+<p>我们不会出售或出租你的个人信息，也不会为广告向第三方提供你的个人信息。云数据仅在提供相应功能所必需的范围内对以下对象可见：</p>
+<ul>
+<li><strong>小队成员</strong>：能看到你的显示昵称、角色、自填认证/累计次数/最大深度、成员状态和公用装备认领；看不到你的邮箱。</li>
+<li><strong>潜店</strong>：只能看到你导入其清单的去重汇总数量，不能看到你的邮箱、昵称或账号资料。</li>
+<li><strong>清单持有人</strong>：潜店分享的清单内容对任何持有链接的人公开可读；请潜店勿在清单中填写不必要的个人信息。</li>
+</ul>
+<p>云数据存储在马来西亚的自建服务器上；不同国家或地区的用户使用云功能时，其云数据会跨境传输到该地区。除取得你的单独同意或法律法规另有规定外，我们不会公开披露你的个人信息。</p>
 
 <h3>8. 保存期限、删除与安全</h3>
-<p>所有本地数据保留在你的设备上，直到你清除应用数据或卸载应用。分享链接把方案数据编码在网址片段中，我们不做服务器端存储。</p>
-<p>你可以在系统设置中清除本应用的数据，或卸载应用，以删除设备上的全部数据。证件保险箱中的条目和方案记录可在应用内单独删除。</p>
-<p>本应用的数据保存在你的设备上。我们会采取合理的技术和管理措施，防止数据遭到未经授权的访问、修改或泄露。请在共享、转让设备或送修前妥善保管你的设备。</p>
+<p>本地数据保留在你的设备上，直到你清除应用数据或卸载应用；离线分享链接把方案快照编码在网址片段中，不经过服务器。云账号资料、小队、共享方案、认领和潜店清单会保留到你注销云账号或删除相应小队/清单。</p>
+<p>你可以在系统设置中清除本应用的数据，或卸载应用，以删除设备上的本地数据；证件保险箱条目、装备和方案记录可在应用内单独删除。对于云数据，你可以在应用内使用「导出云端数据」导出 JSON，或使用「注销云账号」删除云账号。注销会删除你的账号、你拥有的小队（以及其成员、邀请、方案和认领）、你加入其他小队的成员关系与认领、会话和潜店清单；不带账号关联的清单导入计数会继续以匿名形式保留。其他成员服务器上的数据需由他们自行删除。</p>
+<p>我们采取合理的技术和管理措施保护数据：云数据通过 HTTPS 传输，密码使用 scrypt 加盐哈希，登录令牌和邀请令牌只存哈希。请在共享、转让设备或送修前妥善保管你的设备和账号密码；没有绝对安全的系统。</p>
 
 <h3>9. 未成年人保护</h3>
 <p>本应用不专门面向儿童，也不会在明知的情况下收集儿童的个人信息。如果你或你的监护人发现我们不当收集了儿童的个人信息，请通过本政策末尾的联系方式联系我们，我们会尽快删除。</p>
 
 <h3>10. 你的权利</h3>
-<p>根据适用法律，你有权查阅、复制、更正、补充或删除你的个人信息，撤回同意、投诉或举报。由于我们不在服务器收集你的个人信息，你的数据主要保存在设备本地；你可以通过清除应用数据或卸载应用来删除这些数据，也可以通过本政策末尾的联系方式联系我们。</p>
+<p>根据适用法律，你有权查阅、复制、更正、补充或删除你的个人信息，撤回同意、投诉或举报。本地数据可通过清除应用数据或卸载应用删除；云数据可在应用内导出或注销云账号，也可以通过本政策末尾的联系方式联系我们。你可以在「我的」中修改本地自填资料，云账号的昵称/角色/自填资料可在云端功能中更新。</p>
 
 <h3>11. 本政策的更新</h3>
 <p>我们可能因功能变化或法律要求更新本隐私政策。更新后的版本将在本页面发布，并标注新的最后更新日期；重大变更时，我们会以显著方式提示。</p>
@@ -87,40 +103,56 @@
 Email: <a href="mailto:adsl008008@qq.com">adsl008008@qq.com</a></p>
 
 <h3>3. What information we collect and use</h3>
-<p>The App can be used offline. The App does not require registration or login.</p>
-<p>We do not collect, upload, or provide to third parties personal information such as your name, email address, phone number, postal address, location, contacts, photos, or device identifiers.</p>
-<p>If the App adds a feature that collects personal information in the future, we will update this policy and obtain your consent as required before enabling that feature.</p>
+<p>The App can be used offline. Cloud accounts, real squads and shop checklists are <strong>optional</strong>; without registering you can still use local planning, gear, the document vault, saved records and open dive-site search. Cloud features require an email + password account and sign-in. This version does not verify email ownership and has no email OTP or password reset yet.</p>
+<p>When you use cloud features, we collect and process:</p>
+<ul>
+<li><strong>Account data</strong>: email address, salted password hash, session token (hash stored only), display name, role (diver/shop), and the self-reported certification, dive count and maximum depth you enter.</li>
+<li><strong>Squads and members</strong>: squad name, trip date, seat limit, approval setting, members' display names/roles/self-reported profile, membership status and join time; records of approval, decline, removal, leaving and ownership transfer.</li>
+<li><strong>Shared plan</strong>: dive site, date, depth, dive styles, thermal offset, ownership mode, checked-bag allowance, sea-state values, bag definitions and each gear item's shared/bag/rented flags.</li>
+<li><strong>Gear claims and invites</strong>: gear identifier, claiming account and update time; invite token hash, expiry, use count and revocation state.</li>
+<li><strong>Shop profile and checklists</strong>: shop name, location, contact, verification state (there is no manual verification flow yet, so it always shows unverified), checklist title, trip date and items (name, customer-brings or shop-provides, quantity, size, note, optional gear-library link). After sharing, the checklist is publicly readable by anyone holding the link.</li>
+<li><strong>Import counts</strong>: whether an account imported a checklist, so the shop sees only a deduplicated count; your email, display name or checklist contents are never shown to the shop. After account deletion the count remains in an anonymized form no longer linked to the account.</li>
+<li><strong>Security and audit</strong>: for rate limiting, abuse prevention and troubleshooting, the server may record IP addresses, request times and action records such as joins, approvals, removals, plan versions, claims and transfers.</li>
+</ul>
+<p>We do not collect your contacts, precise location, device identifiers or advertising identifiers, and we integrate no advertising, analytics, crash-reporting or payment SDKs. Affiliate links open third-party websites in your system browser under their own privacy policies.</p>
 
 <h3>4. Information stored only on your device</h3>
 <p>To remember your progress and preferences, the App stores the following information locally on your device:</p>
-<ul><li>dive plans, gear and bag assignments, checklist progress, language/unit settings and share count</li><li>saved plan records you choose to create (site, date, depth, suit recommendation, packed weight, gear/bags, checklist and saved time, stored on this device only)</li><li>profile data in Me: display name, role, self-reported highest certification, logged dive count and deepest depth (stored on this device only)</li><li>gear locker items (name, purchase/expiry date, usage count, maximum uses, service interval, reminder days and notes) and custom dive sites (name, coordinates, type and notes), stored on this device only</li><li>squad name, buddy nicknames, invite code and relay chain</li><li>document photos, labels, numbers and expiry dates you add to the offline vault (stored on this device only)</li></ul>
-<p>This information stays on your device. We do not upload it to our servers or share it with third parties. You can delete this data through your device settings or by uninstalling the App.</p>
+<ul><li>dive plans, gear and bag assignments, checklist progress, language/unit settings and share count</li><li>saved plan records you choose to create (site, date, depth, suit recommendation, packed weight, gear/bags, checklist and saved time, stored on this device only)</li><li>profile data in Me: display name, role, self-reported highest certification, logged dive count and deepest depth (stored on this device only)</li><li>gear locker items (name, purchase/expiry date, usage count, maximum uses, service interval, reminder days and notes) and custom dive sites (name, coordinates, type and notes), stored on this device only</li><li>squad name, buddy nicknames, invite code and relay chain</li><li>document photos, labels, numbers and expiry dates you add to the offline vault (stored on this device only)</li><li>shop-checklist snapshots you choose to import, saved shop links and your cloud-account session</li></ul>
+<p>This local information is kept on your device by default and is not uploaded automatically. Only when you choose cloud features are the account data, shared-plan fields, squad data and shop checklist/import actions described in section 3 sent to the server. <strong>The vault photos, labels and numbers, the gear locker, saved plan records and the full custom-site collection are never uploaded.</strong> You can delete local data through your device settings or by uninstalling the App.</p>
 
 <h3>5. Device permissions</h3>
 <p>The App requests only the following device permissions for the stated purposes:</p>
 <ul>
-<li><strong>Android</strong> · <code>android.permission.INTERNET</code>: Used only when you tap Query API: sends the selected dive site coordinates to the Open-Meteo Marine API to fetch water temperature, wave and current data. No account, upload or analytics.</li>
+<li><strong>Android</strong> · <code>android.permission.INTERNET</code>: Used for optional cloud account, squad and shop-checklist HTTPS requests and, when you tap Query API, to send the selected dive site coordinates to the Open-Meteo Marine API. Not used for advertising or analytics; we do not read contacts, precise location or device identifiers.</li>
 </ul>
-<p class="note">Android only (AppGallery). No ads SDK, analytics SDK, payment SDK or Huawei account login. Offline features need no network. Affiliate links open third-party websites in the system browser.</p>
+<p class="note">Android only at present (AppGallery). No ads SDK, analytics SDK, payment SDK or Huawei account login. Offline features need no network. Optional cloud accounts are provided by the operator's own server. Affiliate links open third-party websites in the system browser.</p>
 
 <h3>6. Third-party SDKs and services</h3>
 <p>The App may use the following third-party SDKs or services:</p><ul>
 <li><strong>Open-Meteo Marine API</strong> — Open-Meteo: Optional live marine lookup: sends the coordinates of the dive site you selected to Open-Meteo to fetch marine data. No account, device identifier or contacts are sent. (<a href="https://open-meteo.com/en/terms">Privacy Policy</a>)</li>
 </ul>
+<p><strong>Self-hosted cloud service</strong> — SOUL STUDIO: optional cloud accounts, real squads and shop checklists are stored on the operator's server (server location: Malaysia) to provide the features described in section 3. This is not a third-party advertising or analytics service.</p>
 
 <h3>7. Sharing, transfer and disclosure</h3>
-<p>We do not sell, rent, share or transfer your personal information to third parties, and we do not transfer personal information outside your country or region. We will not publicly disclose your personal information except with your separate consent or where required by law.</p>
+<p>We do not sell or rent your personal information and do not provide it to third parties for advertising. Cloud data is visible only as needed for the relevant feature:</p>
+<ul>
+<li><strong>Squad members</strong>: see your display name, role, self-reported certification/dive count/max depth, membership status and shared-gear claims; they never see your email address.</li>
+<li><strong>Dive shops</strong>: see only the deduplicated aggregate number of customers who imported their checklist; they never see your email, display name or account profile.</li>
+<li><strong>Checklist link holders</strong>: a shop checklist shared by link is publicly readable by anyone holding the link. Shops should not put unnecessary personal information in checklists.</li>
+</ul>
+<p>Cloud data is stored on a self-hosted server in Malaysia; users in other countries or regions therefore have their cloud data transferred to that region. We will not publicly disclose your personal information except with your separate consent or where required by law.</p>
 
 <h3>8. Retention, deletion and security</h3>
-<p>All local data stays on your device until you clear the app data or uninstall the app. Share links encode plan data in the URL fragment; we store no server-side copy.</p>
-<p>You can clear the app data in system settings or uninstall the app to delete all data on the device. Vault entries and saved plan records can be deleted individually inside the app.</p>
-<p>The App's data is stored on your device. We take reasonable technical and organizational measures to protect it against unauthorized access, alteration or disclosure. Please keep your device secure before sharing, transferring or repairing it.</p>
+<p>Local data stays on your device until you clear the app data or uninstall the app; offline share links encode a plan snapshot in the URL fragment without sending it to a server. Cloud account data, squads, shared plans, claims and shop checklists remain until you delete your cloud account or the relevant squad/checklist.</p>
+<p>You can clear app data in system settings or uninstall the app to delete local data; vault entries, gear and saved plan records can be deleted individually inside the app. For cloud data, use "Export cloud data" to obtain a JSON export or "Delete cloud account" to delete your cloud account. Deletion removes your account, squads you own (with their members, invites, plans and claims), your memberships and claims in other squads, sessions and shop checklists; anonymized checklist import counts not linked to an account are retained. Data on other members' own copies must be deleted by them.</p>
+<p>We apply reasonable technical and organizational measures: cloud data is transmitted over HTTPS, passwords are stored as salted scrypt hashes, and session and invite tokens are stored only as hashes. Keep your device and account password secure before sharing, transferring or repairing your device; no system is completely secure.</p>
 
 <h3>9. Children</h3>
 <p>The App is not specifically directed to children, and we do not knowingly collect personal information from children. If you or your guardian believe that we have unintentionally collected a child's personal information, please contact us using the details at the end of this policy and we will delete it promptly.</p>
 
 <h3>10. Your rights</h3>
-<p>Under applicable law, you may have the right to access, copy, correct, supplement or delete your personal information, withdraw consent, and lodge a complaint. Because we do not collect your personal information on our servers, your data is mainly stored locally on your device; you can delete it by clearing the App's data or uninstalling the App, or contact us using the details at the end of this policy.</p>
+<p>Under applicable law, you may have the right to access, copy, correct, supplement or delete your personal information, withdraw consent, and lodge a complaint. You can delete local data by clearing the App's data or uninstalling the App; cloud data can be exported or deleted with the account controls in the App, or you can contact us using the details at the end of this policy. You can edit local self-reported profile fields in Me, and cloud account display name/role/self-reported profile in the cloud features.</p>
 
 <h3>11. Changes to this policy</h3>
 <p>We may update this Privacy Policy in response to feature changes or legal requirements. The updated version will be published on this page with a new last-updated date; we will give prominent notice of material changes.</p>
