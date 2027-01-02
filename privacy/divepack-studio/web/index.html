@@ -27,7 +27,7 @@
 
 <h3>1. 网页版在你的浏览器中保存的数据</h3>
 <ul>
-<li>潜水方案、装备与分箱、小队、保存的方案记录、语言/单位设置、我的个人资料、我的装备库存和自定义潜点保存在 localStorage。证件保险箱使用 IndexedDB。Dive Log 的元数据（日期、时间、潜点、潜伴、潜水服、深度、时长、温度、气压、高氧、能见度、配重、备注）保存在 localStorage，潜水照片、潜水电脑照片和封面缩略图保存在 IndexedDB。使用可选云账号登录并自动同步后，方案、装备/行前清单、已保存方案、我的装备、自定义潜点、导入的潜店清单快照和 Dive Log 元数据会同步到服务器；潜水照片、潜水电脑照片、OCR 原文/置信度、封面缩略图和证件保险箱永远不上传，也不属于云端同步。</li>
+<li>潜水方案、装备与分箱、小队、保存的方案记录、语言/单位设置、我的个人资料、我的装备库存和自定义潜点保存在 localStorage。证件保险箱使用 IndexedDB。Dive Log 的元数据（日期、时间、潜点、潜伴、潜水服、深度、时长、温度、气压、高氧、能见度、配重、备注）保存在 localStorage，潜水照片、潜水电脑照片和封面缩略图保存在 IndexedDB。使用可选云账号登录并手动同步后，方案、装备/行前清单、已保存方案、我的装备、自定义潜点、导入的潜店清单快照和 Dive Log 元数据会同步到服务器；潜水照片、潜水电脑照片、OCR 原文/置信度、封面缩略图和证件保险箱永远不上传，也不属于云端同步。</li>
 <li>Dive Log 的潜水电脑识别由随网页内置的 Tesseract.js 在本机运行，内置英文和简体中文模型；其他语言模型在你点击下载时从运营者的 HTTPS 服务器获取并缓存于本机 IndexedDB。只下载模型文件，照片和识别文字不会发送给我们的服务器或第三方 OCR 服务。</li>
 <li>“附近潜点”只在你授权位置后在本机按直线距离排序；DivePack 不保存坐标，也不发送给服务器。</li>
 <li>可安装的 PWA 会注册 service worker，在本机缓存应用外壳、图标、manifest 和按需加载的 OCR 脚本，以便离线打开。缓存不包含 Travelpayouts 资源或 OCR 模型；模型仅缓存在 IndexedDB。</li>
@@ -47,11 +47,11 @@
 <li><strong>邀请链接</strong>：服务器只保存邀请令牌的哈希、过期时间、使用次数和撤销状态。邀请令牌在创建时显示一次。</li>
 <li><strong>潜店档案与清单</strong>：店名、地点、联系方式、认证状态（当前没有人工认证渠道，所以始终显示未认证）、清单标题、行程日期和项目内容（名称、由顾客自带还是潜店提供、数量、尺码、备注、可选装备库关联）。分享后，清单内容对持有链接的人公开可读。</li>
 <li><strong>导入统计</strong>：记录某账号是否导入过某清单，以便潜店只看到去重后的数量；不向潜店显示你的邮箱、昵称或清单内容。删除账号后，这个计数以不再关联账号的匿名方式保留。</li>
-<li><strong>自动同步的个人工作区</strong>：登录并自动同步后，方案、装备与分箱、行前清单、已保存方案、我的装备、自定义潜点、已导入的潜店清单快照和 Dive Log 元数据（日期、时间、潜点、潜伴、潜水服、深度、时长、温度、水面间隔、气压、高氧、能见度、配重、备注和记录时间）会存储到服务器以跨设备同步。Dive Log 的潜水照片、潜水电脑照片、OCR 原文/置信度、封面缩略图、证件保险箱和 OCR 语言包不属于同步内容。</li>
+<li><strong>手动同步的个人工作区</strong>：登录并手动同步后，方案、装备与分箱、行前清单、已保存方案、我的装备、自定义潜点、已导入的潜店清单快照和 Dive Log 元数据（日期、时间、潜点、潜伴、潜水服、深度、时长、温度、水面间隔、气压、高氧、能见度、配重、备注和记录时间）会存储到服务器以跨设备同步。Dive Log 的潜水照片、潜水电脑照片、OCR 原文/置信度、封面缩略图、证件保险箱和 OCR 语言包不属于同步内容。</li>
 <li><strong>安全与审计</strong>：为限流和排查问题，服务器可能记录 IP 地址、请求时间，以及加入、审批、移除、方案版本、认领和转让等操作记录。</li>
 </ul>
 <p>云端同步只包含 Dive Log 元数据，不上传潜水照片、潜水电脑照片、OCR 原文/置信度、封面缩略图、证件保险箱或 OCR 语言包；这些内容只保存在设备本机。</p>
-<p>你可以在应用内导出云端数据（JSON，包含已同步的工作区）或注销云账号。注销后，你拥有的小队、成员关系、认领、潜店清单、会话和服务器上的工作区数据会被删除；本机数据不会被删除，需要你清除网站数据或卸载应用。云数据存储在马来西亚的服务器上；不同国家/地区的用户使用云功能时，其云数据可能跨境传输到该地区。</p>
+<p>你可以在应用内注销云账号；如需导出云端数据（JSON，包含已同步的工作区），请通过本政策中的联系方式申请。注销后，你拥有的小队、成员关系、认领、潜店清单、会话和服务器上的工作区数据会被删除；本机数据不会被删除，需要你清除网站数据或卸载应用。云数据存储在马来西亚的服务器上；不同国家/地区的用户使用云功能时，其云数据可能跨境传输到该地区。</p>
 
 <h3>3. Travelpayouts Drive 联盟归因与推广</h3>
 <p>为了把符合条件的旅行相关链接转为联盟链接并展示合作方优惠，网页版会加载 <strong>Travelpayouts Drive</strong>（由 Go Travel Un Limited 以 Travelpayouts 品牌提供）的脚本 <code>https://emrldtp.cc/NjI5MTY0.js?t=629164</code> 及其子资源。加载网页时，你的浏览器会直接连接到 Travelpayouts 的服务器，即使你没有点击任何推广链接。</p>
@@ -71,7 +71,7 @@
 <ul>
 <li>你可以在浏览器设置中清除 Cookie 和网站数据，或使用无痕/隐私窗口浏览；清除后，本地保存的方案记录也会一并删除。</li>
 <li>你可以通过浏览器设置或广告/跟踪拦截扩展阻止 <code>emrldtp.cc</code> 等第三方脚本。阻止 Drive 不影响计算器、分箱、清单和记录等核心功能；只是联盟优惠可能不会显示。</li>
-<li>无需注册账号即可使用离线核心功能；云账号完全可选。你可以用应用内的“导出云端数据”和“注销云账号”管理云端信息；本机数据可用浏览器的“清除网站数据”删除。我们不会通过网页版向你请求支付卡号、身份证件或银行账号；云账号密码只用于登录。</li>
+<li>无需注册账号即可使用离线核心功能；云账号完全可选。你可以用应用内的“注销云账号”管理云端信息；如需导出云端数据，请通过本政策中的联系方式申请；本机数据可用浏览器的“清除网站数据”删除。我们不会通过网页版向你请求支付卡号、身份证件或银行账号；云账号密码只用于登录。</li>
 </ul>
 
 <h3>6. 联系我们</h3>
@@ -85,7 +85,7 @@
 
 <h3>1. Data the Website keeps in your browser</h3>
 <ul>
-<li>Dive plans, gear and bag assignments, squad details, saved plan records, language/unit settings, the Me profile, my gear locker and custom dive sites are kept in localStorage. The document vault uses IndexedDB. Dive Log metadata (date, time, site, buddy, suit, depth, duration, temperatures, pressures, nitrox, visibility, weight and notes) is kept in localStorage; diving photos, dive-computer photos and cover thumbnails are kept in IndexedDB. When you sign in to the optional cloud account with auto-sync, plans, gear/prep checklists, saved plans, my gear, custom sites, imported shop-checklist snapshots and Dive Log metadata sync to the server; diving photos, dive-computer photos, raw OCR text/confidence, cover thumbnails and the document vault are never uploaded and are never part of cloud sync.</li>
+<li>Dive plans, gear and bag assignments, squad details, saved plan records, language/unit settings, the Me profile, my gear locker and custom dive sites are kept in localStorage. The document vault uses IndexedDB. Dive Log metadata (date, time, site, buddy, suit, depth, duration, temperatures, pressures, nitrox, visibility, weight and notes) is kept in localStorage; diving photos, dive-computer photos and cover thumbnails are kept in IndexedDB. When you sign in to the optional cloud account and use manual sync, plans, gear/prep checklists, saved plans, my gear, custom sites, imported shop-checklist snapshots and Dive Log metadata sync to the server; diving photos, dive-computer photos, raw OCR text/confidence, cover thumbnails and the document vault are never uploaded and are never part of cloud sync.</li>
 <li>Dive Log recognition runs in your browser with bundled Tesseract.js and built-in English plus Simplified Chinese models; other language models are fetched from the operator's HTTPS server when you choose to download them and cached in IndexedDB on this device. Only the model file is downloaded; photos and recognized text are never sent to our server or a third-party OCR service.</li>
 <li>“Near me” uses your location only on-device after you grant permission, to sort dive sites by straight-line distance; DivePack does not store these coordinates or send them to the server.</li>
 <li>The installable PWA registers a service worker that caches the app shell, icons, manifest and lazy OCR script on this device for offline opening. Its cache does not contain Travelpayouts resources or OCR models; language packs are cached only in IndexedDB.</li>
@@ -105,11 +105,11 @@
 <li><strong>Invite links</strong>: the server stores only an invite token hash, expiry, use count and revocation state. The token itself is shown once at creation.</li>
 <li><strong>Shop profile and checklists</strong>: shop name, location, contact, verification state (there is no manual verification flow yet, so it always shows unverified), checklist title, trip date and items (name, customer-brings/shop-provides, quantity, size, note, optional gear-library link). After sharing, the checklist is publicly readable by anyone holding the link.</li>
 <li><strong>Import counts</strong>: we record whether an account imported a checklist so the shop sees only a deduplicated count; your email, display name or checklist contents are never shown to the shop. After account deletion this count remains in an anonymized form no longer linked to an account.</li>
-<li><strong>Auto-synced personal workspace</strong>: when signed in with auto-sync, plans, gear and bags, prep checklists, saved plans, my gear, custom sites, imported shop-checklist snapshots and Dive Log metadata (date, time, site, buddy, suit, depth, duration, temperatures, surface interval, pressures, nitrox, visibility, weight, notes and record timestamps) are stored on the server to sync across devices. Dive photos, dive-computer photos, raw OCR text/confidence, cover thumbnails, the document vault and OCR language packs are not part of sync.</li>
+<li><strong>Manually synced personal workspace</strong>: when signed in and using manual sync, plans, gear and bags, prep checklists, saved plans, my gear, custom sites, imported shop-checklist snapshots and Dive Log metadata (date, time, site, buddy, suit, depth, duration, temperatures, surface interval, pressures, nitrox, visibility, weight, notes and record timestamps) are stored on the server to sync across devices. Dive photos, dive-computer photos, raw OCR text/confidence, cover thumbnails, the document vault and OCR language packs are not part of sync.</li>
 <li><strong>Security and audit</strong>: for rate limiting and troubleshooting the server may record IP addresses, request times and action records such as joins, approvals, removals, plan versions, claims and ownership transfers.</li>
 </ul>
 <p>Cloud sync contains Dive Log metadata only. Dive photos, dive-computer photos, raw OCR text/confidence, cover thumbnails, the document vault and OCR language packs are never uploaded and stay only on the device.</p>
-<p>You can export your cloud data (JSON, including the synced workspace) or delete your cloud account inside the app. Deleting it removes squads you own, memberships, claims, shop checklists, sessions and workspace data on the server; local device data is not deleted and requires clearing site data or uninstalling. Cloud data is stored on a server in Malaysia; users in other countries or regions may therefore have their cloud data transferred to and processed in that region.</p>
+<p>You can delete your cloud account inside the app; to request an export of your cloud data (JSON, including the synced workspace), contact us using the details in this policy. Deleting it removes squads you own, memberships, claims, shop checklists, sessions and workspace data on the server; local device data is not deleted and requires clearing site data or uninstalling. Cloud data is stored on a server in Malaysia; users in other countries or regions may therefore have their cloud data transferred to and processed in that region.</p>
 
 <h3>3. Travelpayouts Drive attribution and promotions</h3>
 <p>To turn eligible travel links into affiliate links and show partner offers, the Website loads the <strong>Travelpayouts Drive</strong> script <code>https://emrldtp.cc/NjI5MTY0.js?t=629164</code> and its subresources. Travelpayouts Drive is provided by Go Travel Un Limited under the Travelpayouts brand. When the page loads, your browser connects directly to Travelpayouts servers even if you do not click a promotional link.</p>
@@ -129,7 +129,7 @@
 <ul>
 <li>You can clear cookies and site data in your browser settings or use a private/incognito window. Clearing them also deletes the plans saved locally.</li>
 <li>You can block third-party scripts such as <code>emrldtp.cc</code> in your browser settings or with a tracking-blocker extension. Blocking Drive does not affect the calculator, bag checks, checklists or plan records; partner offers may simply not appear.</li>
-<li>No account is required for core offline features; a cloud account is optional. Use "Export cloud data" and "Delete cloud account" in the app to manage cloud information, and clear site data in your browser to remove local data. We do not ask you through the Website for payment card numbers, identity documents or bank account details; a cloud account password is used only for sign-in.</li>
+<li>No account is required for core offline features; a cloud account is optional. Use "Delete cloud account" in the app to manage cloud information; to request an export, contact us using the details in this policy, and clear site data in your browser to remove local data. We do not ask you through the Website for payment card numbers, identity documents or bank account details; a cloud account password is used only for sign-in.</li>
 </ul>
 
 <h3>6. Contact us</h3>
